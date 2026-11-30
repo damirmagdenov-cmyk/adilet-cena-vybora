@@ -210,11 +210,11 @@ label scene7:
 
             play music m_tense fadeout 1.0 fadein 1.5
             hide students with dissolve
-            show arman normal at pos_midleft
-            show officer normal at slide_in_right(0.8)
+            show arman normal at pos_left
+            show officer normal at slide_in_right(0.88)
             "К компании подходит пеший патруль полиции, который фиксирует грубую нецензурную брань в общественном месте, мешающую окружающим."
 
-            show arman shock at pos_midleft
+            show arman shock at pos_left
             show hero shock at pos_left
             patrol "Добрый день. Вы находитесь в общественном месте, выражаетесь нецензурной бранью, нарушаете общественный порядок. Пройдёмте для составления административного протокола."
 
@@ -232,8 +232,8 @@ label scene7:
 
             arman "(оглядываясь) Ладно, согласен, перегнул. Извини."
 
-            show students normal at pos_midleft
-            show officer normal at slide_in_right(0.86)
+            show students normal at students_side
+            show officer normal at slide_in_right(1.0)
             "Подошедший патруль делает устное замечание курящим у входа ребятам, но к [player_name] вопросов не возникает. Друзья спокойно идут к автобусной остановке."
             hide officer
             hide students
@@ -272,7 +272,7 @@ label scene8:
             scene bg bus
             with Dissolve(0.8)
             show hero normal at pos_left
-            show arman normal at pos_midright
+            show arman normal at pos_left
             with dissolve
             "Через две остановки двери открываются, и в салон заходят контролёры транспортного контроля в жилетах с терминалами проверки."
 
@@ -282,7 +282,7 @@ label scene8:
 
             play sound s_valid_err
             show hero shock at pos_left
-            show arman shock at pos_midright
+            show arman shock at pos_left
             camera at quake_soft
             "Оплаты в системе нет. Контролёры фиксируют факт безбилетного проезда, вызывают уполномоченное лицо для оформления штрафа. Экономия в 120 тенге оборачивается штрафом в 2 МРП (8 650 тенге) и испорченным вечером."
             camera
@@ -303,7 +303,7 @@ label scene8:
             pause 0.5
             play sound s_valid_ok
             "Оба сканируют QR-код."
-            show arman normal at pos_midright
+            show arman normal at pos_left
             show controller normal at slide_in_right(0.88)
             "На следующей остановке в салон действительно заходят контролёры. Друзья спокойно показывают электронные билеты на экранах смартфонов."
 

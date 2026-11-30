@@ -299,6 +299,10 @@ transform pos_midright:
 transform pos_right:
     xalign 0.84 yanchor 0.0 ypos SPR_Y zoom SPR_ZOOM xoffset 0 yoffset 0 alpha 1.0
 
+## Группа студентов сбоку (уже, чтобы рядом поместился ещё персонаж)
+transform students_side:
+    xalign 0.0 yanchor 0.0 ypos 120 zoom 1.15 xoffset 0 yoffset 0 alpha 1.0
+
 ## Плавное появление снизу
 transform char_in(x=0.5):
     xalign x yanchor 0.0 ypos SPR_Y zoom SPR_ZOOM
