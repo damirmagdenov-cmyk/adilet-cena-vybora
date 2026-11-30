@@ -1,0 +1,90 @@
+ЗВУКОВЫЕ ЭФФЕКТЫ — ИСТОЧНИКИ И ЛИЦЕНЗИИ
+=======================================
+
+Все звуки скачаны из открытых библиотек. Обработка: обрезка тишины, выравнивание громкости,
+короткие фейды, в отдельных случаях склейка/наложение нескольких записей. Формат: OGG Vorbis.
+
+audio/sfx/click.ogg — клик кнопки интерфейса
+    • click_002.ogg — автор: Kenney (kenney.nl) — лицензия: CC0 — https://opengameart.org/content/interface-sounds
+
+audio/sfx/hover.ogg — наведение на кнопку
+    • tick_002.ogg — автор: Kenney (kenney.nl) — лицензия: CC0 — https://opengameart.org/content/interface-sounds
+
+audio/sfx/notify.ogg — сообщение в мессенджере
+    • Ding.ogg — автор: Robin Lamb — лицензия: CC0 — https://opengameart.org/content/ui-sound-effects-button-clicks-user-feedback-notifications
+
+audio/sfx/system.ogg — системное уведомление (eOtinish, банк)
+    • confirmation_002.ogg — автор: Kenney (kenney.nl) — лицензия: CC0 — https://opengameart.org/content/interface-sounds
+
+audio/sfx/card.ogg — появление юридической карточки
+    • swish-6.wav — автор: artisticdude — лицензия: CC0 — https://opengameart.org/content/swishes-sound-pack
+    • confirmation_001.ogg — автор: Kenney (kenney.nl) — лицензия: CC0 — https://opengameart.org/content/interface-sounds
+
+audio/sfx/resp_up.ogg — рост шкалы ответственности
+    • confirmation_004.ogg — автор: Kenney (kenney.nl) — лицензия: CC0 — https://opengameart.org/content/interface-sounds
+
+audio/sfx/resp_down.ogg — падение шкалы ответственности
+    • negative_sound.ogg — автор: Robin Lamb — лицензия: CC0 — https://opengameart.org/content/ui-sound-effects-button-clicks-user-feedback-notifications
+
+audio/sfx/phone_ring.ogg — входящий звонок
+    • chirptone.wav — автор: Zane Little Music — лицензия: CC0 — https://opengameart.org/content/modern-ringtone-chirptone
+
+audio/sfx/phone_vibrate.ogg — вибрация телефона (электрическое жужжание)
+    • buzz_0.ogg — автор: themightyglider — лицензия: CC0 — https://opengameart.org/content/electric-buzz
+
+audio/sfx/brakes_crash.ogg — визг тормозов и удар (ДТП, сцена 3)
+    • tires_squal_loop.wav — автор: qubodup — лицензия: CC-BY 3.0 — https://opengameart.org/content/car-tire-squeal-skid-loop
+    • qubodup-crash.ogg — автор: qubodup — лицензия: CC0 — https://opengameart.org/content/crash-collision
+
+audio/sfx/punch.ogg — удары в драке
+    • hit_02.ogg — автор: rubberduck — лицензия: CC0 — https://opengameart.org/content/100-cc0-sfx
+    • bfh1_hit_03.ogg — автор: rubberduck — лицензия: CC0 — https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+
+audio/sfx/bump.ogg — толчок плечом
+    • bfh1_hit_03.ogg — автор: rubberduck — лицензия: CC0 — https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+
+audio/sfx/validator_ok.ogg — валидатор: оплата прошла
+    • beep.ogg — автор: Test User (OpenGameArt) — лицензия: CC0 — https://opengameart.org/content/beep-sound
+
+audio/sfx/validator_error.ogg — терминал контролёра: оплаты нет
+    • error_008.ogg — автор: Kenney (kenney.nl) — лицензия: CC0 — https://opengameart.org/content/interface-sounds
+
+audio/sfx/camera.ogg — затвор камеры
+    • camera_0.ogg — автор: FacadeGaikan — лицензия: CC0 — https://opengameart.org/content/camerashudder
+
+audio/sfx/sting.ogg — тревожный акцент
+    • mystery_sting.ogg — автор: railkill — лицензия: CC0 — https://opengameart.org/content/mystery-sting
+
+audio/sfx/heartbeat.ogg — сердцебиение
+    • heartbeat_slow_0.wav — автор: bart — лицензия: CC0 — https://opengameart.org/content/heartbeat-sounds
+
+audio/sfx/siren.ogg — сирена полиции
+    • siren_0.mp3 — автор: aquinn — лицензия: CC0 — https://opengameart.org/content/sirens-and-alarm-noise
+
+audio/sfx/doorbell.ogg — дверной звонок
+    • doorbell-old-tring.ogg — автор: qubodup — лицензия: CC0 — https://opengameart.org/content/doorbell-ring
+
+audio/sfx/knock.ogg — стук в дверь
+    • knock_on_door.wav — автор: Asud12 (Wikimedia Commons) — лицензия: CC0 — https://commons.wikimedia.org/wiki/File:Knock_on_door.wav
+
+audio/sfx/hangup.ogg — гудки «занято» после обрыва звонка
+    • beep.ogg — автор: Test User (OpenGameArt) — лицензия: CC0 — https://opengameart.org/content/beep-sound
+
+audio/sfx/push_alert.ogg — тревожный push о списании денег
+    • alarm_0.ogg — автор: yd — лицензия: CC0 — https://opengameart.org/content/short-alarm
+
+audio/sfx/typing.ogg — набор текста
+    • typing_0.ogg — автор: johndekale — лицензия: CC0 — https://opengameart.org/content/typing-soundeffect
+
+audio/sfx/whoosh.ogg — свист/переход
+    • swish-6.wav — автор: artisticdude — лицензия: CC0 — https://opengameart.org/content/swishes-sound-pack
+
+audio/sfx/bottle.ogg — бутылка
+    • bottle.wav — автор: artisticdude — лицензия: CC0 — https://opengameart.org/content/rpg-sound-pack
+
+audio/sfx/chronicle.ogg — появление карточки хроники
+    • pluck_002.ogg — автор: Kenney (kenney.nl) — лицензия: CC0 — https://opengameart.org/content/interface-sounds
+
+Атрибуция для CC-BY 3.0: «Car tire squeal skid loop» by qubodup, OpenGameArt.org,
+https://opengameart.org/content/car-tire-squeal-skid-loop, лицензия CC-BY 3.0
+(https://creativecommons.org/licenses/by/3.0/). Изменения: обрезка, наложение удара, нормализация.
